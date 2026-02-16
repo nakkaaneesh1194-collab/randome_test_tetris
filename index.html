@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetris - Free Web Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel left">
+      <h1>Tetris</h1>
+      <p class="subtitle">Classic falling blocks, built for the web.</p>
+
+      <div class="stats">
+        <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+        <div class="stat"><span>Lines</span><strong id="lines">0</strong></div>
+        <div class="stat"><span>Level</span><strong id="level">1</strong></div>
+      </div>
+
+      <div class="controls">
+        <h2>Controls</h2>
+        <ul>
+          <li><kbd>←</kbd><kbd>→</kbd> Move</li>
+          <li><kbd>↓</kbd> Soft drop</li>
+          <li><kbd>↑</kbd> Rotate</li>
+          <li><kbd>Space</kbd> Hard drop</li>
+          <li><kbd>P</kbd> Pause</li>
+          <li><kbd>R</kbd> Restart</li>
+        </ul>
+      </div>
+
+      <p class="hint" id="status">Press any arrow key or Space to start.</p>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="board" width="300" height="600" aria-label="Tetris game board"></canvas>
+    </section>
+
+    <section class="panel right">
+      <h2>Next</h2>
+      <canvas id="next" width="120" height="120" aria-label="Next piece preview"></canvas>
+
+      <div class="touch" aria-label="Touch controls">
+        <button data-action="left">◀</button>
+        <button data-action="rotate">⟳</button>
+        <button data-action="right">▶</button>
+        <button data-action="down">▼</button>
+        <button data-action="drop">DROP</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Publish free on GitHub Pages, Netlify, or Cloudflare Pages.</p>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
